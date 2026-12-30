@@ -1,0 +1,8 @@
+.DS_Store
+.env
+.env.local
+.idea/
+.ruff_cache/
+*.log
+dist/
+target/
