@@ -1,0 +1,1 @@
+Accepts INI audio metadata payloads over a Unix socket, merges duplicate sections, and streams merged records as NDJSON with clean SIGPIPE termination.
