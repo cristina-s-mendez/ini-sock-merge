@@ -12,3 +12,5 @@ fn main() {
         for (k, v) in map { if writeln!(std::io::stdout(), "{{\"section\":\"{}\",\"count\":{}}}", k, v.len()).is_err() { return; } }
     }
 }
+#[allow(dead_code)]
+fn is_flag(s: &str) -> bool { s.starts_with('-') }
